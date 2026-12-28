@@ -64,4 +64,3 @@ print(months_remaining)
 message=f"You have {days_remaining} days, {weeks_remaining} weeks, and {months_remaining} months left."
 print(message)
 age=12
-print("you are"+age+"years old")
